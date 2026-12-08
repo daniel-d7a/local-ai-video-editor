@@ -1,0 +1,11 @@
+node_modules/
+.output/
+.vinxi/
+dist/
+projects/
+.nitro/
+.tanstack/
+*.log
+logs/
+.scratch/
+.DS_Store

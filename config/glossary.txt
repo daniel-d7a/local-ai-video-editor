@@ -1,0 +1,57 @@
+# Egyptian Arabic + English Tech Glossary for Whisper initial_prompt
+# One term per line; lines starting with # are ignored.
+
+React
+TypeScript
+JavaScript
+Next.js
+Remotion
+TanStack
+Tailwind CSS
+Vite
+Node.js
+Python
+uv
+Pydantic
+faster-whisper
+Silero VAD
+FFmpeg
+Docker
+Kubernetes
+PostgreSQL
+Redis
+API
+REST
+GraphQL
+Backend
+Frontend
+Full-stack
+Git
+GitHub
+CI/CD
+Linux
+CUDA
+OpenCode
+Vercel
+Supabase
+Prisma
+Drizzle
+Zod
+WebSocket
+OAuth
+JWT
+JSON
+CLI
+SDK
+LLM
+MCP
+بص يا سيدي
+يعني
+عشان
+الـ component
+الـ state
+الـ backend
+الـ frontend
+الـ database
+الـ server
+الـ deploy
