@@ -1,0 +1,24 @@
+[project]
+name = "worker"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "eyad alsherif", email = "eyad.taym.saba@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "faster-whisper>=1.2.1",
+    "imageio-ffmpeg>=0.8.2",
+    "nvidia-cublas-cu12>=12.9.3.13",
+    "onnxruntime>=1.23.2",
+    "pydantic>=2.14.4",
+    "silero-vad>=6.3",
+]
+
+[project.scripts]
+worker = "worker:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
